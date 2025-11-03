@@ -1,0 +1,3 @@
+the first import and export data is related to general contact, only first name ,last name and phone, using postresql, clinic db. all codes related are import1.py,export1.py, sample-data1.csv and exported_contacts1.csv
+oct20 is for import and export for book table which incude author, book name , year and price using exercise database.
+oct21 is for import and export for patient, using excercis db and export in json format

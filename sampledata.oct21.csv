@@ -1,0 +1,50 @@
+Patient Name,Phone,Sick History,Test Result
+Alice Wong,+852-9123-4567,Diabetes,Positive
+Brian Chan,+852-9345-6789,Hypertension,Negative
+Carmen Lee,+852-9888-1234,Asthma,Positive
+David Ho,+852-9234-5678,High Cholesterol,Negative
+Emily Lau,+852-9567-4321,Thyroid Disorder,Positive
+Felix Ng,+852-9012-3456,Arthritis,Negative
+Grace Lam,+852-9789-6543,Heart Disease,Positive
+Henry Yip,+852-9678-1234,Chronic Kidney Disease,Negative
+Ivy Cheng,+852-9456-7890,Anemia,Positive
+Jackie Ma,+852-9345-6781,Diabetes,Negative
+Karen Tong,+852-9234-5671,Hypertension,Positive
+Leo Fong,+852-9123-4561,Asthma,Negative
+Maggie Tsui,+852-9888-1231,High Cholesterol,Positive
+Nathan Kwok,+852-9567-4322,Thyroid Disorder,Negative
+Olivia Poon,+852-9012-3457,Arthritis,Positive
+Peter Chiu,+852-9789-6544,Heart Disease,Negative
+Queenie Tam,+852-9678-1235,Chronic Kidney Disease,Positive
+Raymond Luk,+852-9456-7891,Anemia,Negative
+Sandy Ko,+852-9345-6782,Diabetes,Positive
+Tommy Cheung,+852-9234-5672,Hypertension,Negative
+Una Leung,+852-9123-4562,Asthma,Positive
+Victor Yuen,+852-9888-1232,High Cholesterol,Negative
+Wendy Tse,+852-9567-4323,Thyroid Disorder,Positive
+Xavier Lau,+852-9012-3458,Arthritis,Negative
+Yvonne Kwan,+852-9789-6545,Heart Disease,Positive
+Zachary Lam,+852-9678-1236,Chronic Kidney Disease,Negative
+Anita Fok,+852-9456-7892,Anemia,Positive
+Benny So,+852-9345-6783,Diabetes,Negative
+Chloe Man,+852-9234-5673,Hypertension,Positive
+Derek Poon,+852-9123-4563,Asthma,Negative
+Elaine Mok,+852-9888-1233,High Cholesterol,Positive
+Freddy Luk,+852-9567-4324,Thyroid Disorder,Negative
+Gina Yau,+852-9012-3459,Arthritis,Positive
+Hubert Chan,+852-9789-6546,Heart Disease,Negative
+Isabel Choi,+852-9678-1237,Chronic Kidney Disease,Positive
+Jason Fung,+852-9456-7893,Anemia,Negative
+Kathy Leung,+852-9345-6784,Diabetes,Positive
+Louis Tam,+852-9234-5674,Hypertension,Negative
+Mandy Yip,+852-9123-4564,Asthma,Positive
+Nicholas Wong,+852-9888-1234,High Cholesterol,Negative
+Ophelia Cheng,+852-9567-4325,Thyroid Disorder,Positive
+Patrick Ho,+852-9012-3460,Arthritis,Negative
+Queena Ng,+852-9789-6547,Heart Disease,Positive
+Ronald Lee,+852-9678-1238,Chronic Kidney Disease,Negative
+Samantha Fong,+852-9456-7894,Anemia,Positive
+Timothy Cheung,+852-9345-6785,Diabetes,Negative
+Ursula Lam,+852-9234-5675,Hypertension,Positive
+Vincent Yau,+852-9123-4565,Asthma,Negative
+Winnie Tong,+852-9888-1235,High Cholesterol,Positive

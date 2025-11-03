@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Alice Wong",
+    "phone": "+852-9123-4567",
+    "sick_history": "Diabetes",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Brian Chan",
+    "phone": "+852-9345-6789",
+    "sick_history": "Hypertension",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Carmen Lee",
+    "phone": "+852-9888-1234",
+    "sick_history": "Asthma",
+    "test_result": "Positive"
+  },
+  {
+    "name": "David Ho",
+    "phone": "+852-9234-5678",
+    "sick_history": "High Cholesterol",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Emily Lau",
+    "phone": "+852-9567-4321",
+    "sick_history": "Thyroid Disorder",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Felix Ng",
+    "phone": "+852-9012-3456",
+    "sick_history": "Arthritis",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Grace Lam",
+    "phone": "+852-9789-6543",
+    "sick_history": "Heart Disease",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Henry Yip",
+    "phone": "+852-9678-1234",
+    "sick_history": "Chronic Kidney Disease",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Ivy Cheng",
+    "phone": "+852-9456-7890",
+    "sick_history": "Anemia",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Jackie Ma",
+    "phone": "+852-9345-6781",
+    "sick_history": "Diabetes",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Karen Tong",
+    "phone": "+852-9234-5671",
+    "sick_history": "Hypertension",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Leo Fong",
+    "phone": "+852-9123-4561",
+    "sick_history": "Asthma",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Maggie Tsui",
+    "phone": "+852-9888-1231",
+    "sick_history": "High Cholesterol",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Nathan Kwok",
+    "phone": "+852-9567-4322",
+    "sick_history": "Thyroid Disorder",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Olivia Poon",
+    "phone": "+852-9012-3457",
+    "sick_history": "Arthritis",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Peter Chiu",
+    "phone": "+852-9789-6544",
+    "sick_history": "Heart Disease",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Queenie Tam",
+    "phone": "+852-9678-1235",
+    "sick_history": "Chronic Kidney Disease",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Raymond Luk",
+    "phone": "+852-9456-7891",
+    "sick_history": "Anemia",
+    "test_result": "Negative"
+  },
+  {
+    "name": "Sandy Ko",
+    "phone": "+852-9345-6782",
+    "sick_history": "Diabetes",
+    "test_result": "Positive"
+  },
+  {
+    "name": "Tommy Cheung",
+    "phone": "+852-9234-5672",
+    "sick_history": "Hypertension",
+    "test_result": "Negative"
+  }
+]

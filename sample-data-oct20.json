@@ -1,0 +1,22 @@
+[
+  {"bookName": "The Silent Grove", "author": "Elena Hart", "year": 2018, "price": 14.99},
+  {"bookName": "Echoes of Tomorrow", "author": "Marcus Vane", "year": 2020, "price": 19.95},
+  {"bookName": "Whispers in the Wind", "author": "Clara Moon", "year": 2016, "price": 12.50},
+  {"bookName": "The Quantum Thief", "author": "Raj Patel", "year": 2021, "price": 22.00},
+  {"bookName": "Beneath Crimson Skies", "author": "Lydia Frost", "year": 2019, "price": 16.75},
+  {"bookName": "Fragments of Light", "author": "Noah Greene", "year": 2022, "price": 18.40},
+  {"bookName": "The Last Ember", "author": "Sophie Lang", "year": 2017, "price": 13.60},
+  {"bookName": "Digital Shadows", "author": "Tomoko Ishikawa", "year": 2023, "price": 21.99},
+  {"bookName": "The Forgotten Code", "author": "Ethan Cross", "year": 2015, "price": 11.25},
+  {"bookName": "Celestial Drift", "author": "Maya Chen", "year": 2020, "price": 17.80},
+  {"bookName": "The Iron Verse", "author": "Gabriel Stone", "year": 2021, "price": 20.00},
+  {"bookName": "Ashes and Stardust", "author": "Isabel Rowe", "year": 2018, "price": 15.90},
+  {"bookName": "The Memory Architect", "author": "Julian Black", "year": 2022, "price": 23.50},
+  {"bookName": "Stormbound", "author": "Arielle Quinn", "year": 2016, "price": 12.99},
+  {"bookName": "The Glass Labyrinth", "author": "Victor Hale", "year": 2019, "price": 16.20},
+  {"bookName": "Chronicles of the Deep", "author": "Nina Torres", "year": 2023, "price": 24.10},
+  {"bookName": "The Painted Horizon", "author": "Leo March", "year": 2017, "price": 13.45},
+  {"bookName": "Echo Chamber", "author": "Zara Blake", "year": 2020, "price": 19.30},
+  {"bookName": "The Algorithmic Heart", "author": "Omar Reyes", "year": 2021, "price": 22.75},
+  {"bookName": "Twilight Protocol", "author": "Kendra Miles", "year": 2022, "price": 18.95}
+]
